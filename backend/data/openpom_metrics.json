@@ -1,0 +1,10 @@
+{
+  "model": "OpenPOM-MPNNPOMModel",
+  "molecules": 5308,
+  "n_tasks": 50,
+  "embedding_dim": 256,
+  "epochs": 20,
+  "device": "cpu",
+  "val_macro_roc_auc": 0.8502,
+  "test_macro_roc_auc": 0.8574
+}

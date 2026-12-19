@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/openpom_ckpt/
+data/pubchem_cas_cache.json
+data/pubchem_title_cache.json

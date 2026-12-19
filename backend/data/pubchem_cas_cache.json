@@ -1,0 +1,296 @@
+{
+  "80-54-6": {
+    "cas": "80-54-6",
+    "smiles": "CC(CC1=CC=C(C=C1)C(C)(C)C)C=O",
+    "canonical_smiles": "CC(C=O)Cc1ccc(C(C)(C)C)cc1",
+    "title": "Lilial",
+    "inchikey": "SDQFDHOLCGWZPU-UHFFFAOYSA-N"
+  },
+  "31906-04-4": {
+    "cas": "31906-04-4",
+    "smiles": "CC(C)(CCCC1=CCC(CC1)C=O)O",
+    "canonical_smiles": "CC(C)(O)CCCC1=CCC(C=O)CC1",
+    "title": "Liral",
+    "inchikey": "ORMHZBNNECIKOH-UHFFFAOYSA-N"
+  },
+  "526-37-4": {
+    "cas": "526-37-4",
+    "smiles": "CC1=CC(=C(C(=C1)O)C=O)O",
+    "canonical_smiles": "Cc1cc(O)c(C=O)c(O)c1",
+    "title": "2,6-Dihydroxy-4-Methylbenzaldehyde",
+    "inchikey": "JASONGFGOLHLGB-UHFFFAOYSA-N"
+  },
+  "57074-21-2": {
+    "cas": "57074-21-2",
+    "smiles": "CC1=CC(=C(C(=C1Cl)O)C=O)O",
+    "canonical_smiles": "Cc1cc(O)c(C=O)c(O)c1Cl",
+    "title": "3-Chloro-2,6-dihydroxy-4-methylbenzaldehyde",
+    "inchikey": "IOTAGSGSURFFDS-UHFFFAOYSA-N"
+  },
+  "83-66-9": {
+    "cas": "83-66-9",
+    "smiles": "CC1=C(C=C(C(=C1[N+](=O)[O-])OC)C(C)(C)C)[N+](=O)[O-]",
+    "canonical_smiles": "COc1c(C(C)(C)C)cc([N+](=O)[O-])c(C)c1[N+](=O)[O-]",
+    "title": "Musk ambrette",
+    "inchikey": "SUAUILGSCPYJCS-UHFFFAOYSA-N"
+  },
+  "94-59-7": {
+    "cas": "94-59-7",
+    "smiles": "C=CCC1=CC2=C(C=C1)OCO2",
+    "canonical_smiles": "C=CCc1ccc2c(c1)OCO2",
+    "title": "Safrole",
+    "inchikey": "ZMQAAUBTXCXRIC-UHFFFAOYSA-N"
+  },
+  "120-58-1": {
+    "cas": "120-58-1",
+    "smiles": "C/C=C/C1=CC2=C(C=C1)OCO2",
+    "canonical_smiles": "C/C=C/c1ccc2c(c1)OCO2",
+    "title": "Isosafrole",
+    "inchikey": "VHVOLFRBFDOUSH-NSCUHMNNSA-N"
+  },
+  "94-58-6": {
+    "cas": "94-58-6",
+    "smiles": "CCCC1=CC2=C(C=C1)OCO2",
+    "canonical_smiles": "CCCc1ccc2c(c1)OCO2",
+    "title": "Dihydrosafrole",
+    "inchikey": "MYEIDJPOUKASEC-UHFFFAOYSA-N"
+  },
+  "81-15-2": {
+    "cas": "81-15-2",
+    "smiles": "CC1=C(C(=C(C(=C1[N+](=O)[O-])C(C)(C)C)[N+](=O)[O-])C)[N+](=O)[O-]",
+    "canonical_smiles": "Cc1c([N+](=O)[O-])c(C)c([N+](=O)[O-])c(C(C)(C)C)c1[N+](=O)[O-]",
+    "title": "Musk Xylene",
+    "inchikey": "XMWRWTSZNLOZFN-UHFFFAOYSA-N"
+  },
+  "97-54-1": {
+    "cas": "97-54-1",
+    "smiles": "C/C=C/C1=CC(=C(C=C1)O)OC",
+    "canonical_smiles": "C/C=C/c1ccc(O)c(OC)c1",
+    "title": "Isoeugenol",
+    "inchikey": "BJIOGJUNALELMI-ONEGZZNKSA-N"
+  },
+  "97-53-0": {
+    "cas": "97-53-0",
+    "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+    "canonical_smiles": "C=CCc1ccc(O)c(OC)c1",
+    "title": "Eugenol",
+    "inchikey": "RRAFCDWBNXTKKO-UHFFFAOYSA-N"
+  },
+  "5392-40-5": {
+    "cas": "5392-40-5",
+    "smiles": "CC(=CCC/C(=C/C=O)/C)C",
+    "canonical_smiles": "CC(C)=CCC/C(C)=C/C=O",
+    "title": "Citral",
+    "inchikey": "WTEVQBCEXWBHNA-JXMROGBWSA-N"
+  },
+  "104-55-2": {
+    "cas": "104-55-2",
+    "smiles": "C1=CC=C(C=C1)/C=C/C=O",
+    "canonical_smiles": "O=C/C=C/c1ccccc1",
+    "title": "Cinnamaldehyde",
+    "inchikey": "KJPRLNWUNMBNBZ-QPJJXVBHSA-N"
+  },
+  "91-64-5": {
+    "cas": "91-64-5",
+    "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+    "canonical_smiles": "O=c1ccc2ccccc2o1",
+    "title": "Coumarin",
+    "inchikey": "ZYGHJZDHTFUPRJ-UHFFFAOYSA-N"
+  },
+  "101-86-0": {
+    "cas": "101-86-0",
+    "smiles": "CCCCCC/C(=C\\C1=CC=CC=C1)/C=O",
+    "canonical_smiles": "CCCCCC/C(C=O)=C\\c1ccccc1",
+    "title": "alpha-Hexylcinnamaldehyde",
+    "inchikey": "GUUHFMWKWLOQMM-NTCAYCPXSA-N"
+  },
+  "122-40-7": {
+    "cas": "122-40-7",
+    "smiles": "CCCCCC(=CC1=CC=CC=C1)C=O",
+    "canonical_smiles": "CCCCCC(C=O)=Cc1ccccc1",
+    "title": "Amylcinnamaldehyde",
+    "inchikey": "HMKKIXGYKWDQSV-UHFFFAOYSA-N"
+  },
+  "107-75-5": {
+    "cas": "107-75-5",
+    "smiles": "CC(CCCC(C)(C)O)CC=O",
+    "canonical_smiles": "CC(CC=O)CCCC(C)(C)O",
+    "title": "Hydroxycitronellal",
+    "inchikey": "WPFVBOQKRVRMJB-UHFFFAOYSA-N"
+  },
+  "106-24-1": {
+    "cas": "106-24-1",
+    "smiles": "CC(=CCC/C(=C/CO)/C)C",
+    "canonical_smiles": "CC(C)=CCC/C(C)=C/CO",
+    "title": "Geraniol",
+    "inchikey": "GLZPCOQZEFWAFX-JXMROGBWSA-N"
+  },
+  "106-22-9": {
+    "cas": "106-22-9",
+    "smiles": "CC(CCC=C(C)C)CCO",
+    "canonical_smiles": "CC(C)=CCCC(C)CCO",
+    "title": "Citronellol",
+    "inchikey": "QMVPMAAFGQKVCJ-UHFFFAOYSA-N"
+  },
+  "104-54-1": {
+    "cas": "104-54-1",
+    "smiles": "C1=CC=C(C=C1)/C=C/CO",
+    "canonical_smiles": "OC/C=C/c1ccccc1",
+    "title": "Cinnamyl Alcohol",
+    "inchikey": "OOCCDEMITAIZTP-QPJJXVBHSA-N"
+  },
+  "4602-84-0": {
+    "cas": "4602-84-0",
+    "smiles": "CC(=CCC/C(=C/CC/C(=C/CO)/C)/C)C",
+    "canonical_smiles": "CC(C)=CCC/C(C)=C/CC/C(C)=C/CO",
+    "title": "Farnesol",
+    "inchikey": "CRDAMVZIKSXKFV-YFVJMOTDSA-N"
+  },
+  "120-51-4": {
+    "cas": "120-51-4",
+    "smiles": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2",
+    "canonical_smiles": "O=C(OCc1ccccc1)c1ccccc1",
+    "title": "Benzyl Benzoate",
+    "inchikey": "SESFRYSPDFLNCH-UHFFFAOYSA-N"
+  },
+  "118-58-1": {
+    "cas": "118-58-1",
+    "smiles": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2O",
+    "canonical_smiles": "O=C(OCc1ccccc1)c1ccccc1O",
+    "title": "Benzyl Salicylate",
+    "inchikey": "ZCTQGTTXIYCGGC-UHFFFAOYSA-N"
+  },
+  "93-15-2": {
+    "cas": "93-15-2",
+    "smiles": "COC1=C(C=C(C=C1)CC=C)OC",
+    "canonical_smiles": "C=CCc1ccc(OC)c(OC)c1",
+    "title": "Methyleugenol",
+    "inchikey": "ZYEMGPIYFIJGTP-UHFFFAOYSA-N"
+  },
+  "140-67-0": {
+    "cas": "140-67-0",
+    "smiles": "COC1=CC=C(C=C1)CC=C",
+    "canonical_smiles": "C=CCc1ccc(OC)cc1",
+    "title": "Estragole",
+    "inchikey": "ZFMSMUAANRJZFM-UHFFFAOYSA-N"
+  },
+  "105-13-5": {
+    "cas": "105-13-5",
+    "smiles": "COC1=CC=C(C=C1)CO",
+    "canonical_smiles": "COc1ccc(CO)cc1",
+    "title": "4-Methoxybenzyl alcohol",
+    "inchikey": "MSHFRERJPWKJFX-UHFFFAOYSA-N"
+  },
+  "100-51-6": {
+    "cas": "100-51-6",
+    "smiles": "C1=CC=C(C=C1)CO",
+    "canonical_smiles": "OCc1ccccc1",
+    "title": "Benzyl Alcohol",
+    "inchikey": "WVDDGKGOMKODPV-UHFFFAOYSA-N"
+  },
+  "103-41-3": {
+    "cas": "103-41-3",
+    "smiles": "C1=CC=C(C=C1)COC(=O)/C=C/C2=CC=CC=C2",
+    "canonical_smiles": "O=C(/C=C/c1ccccc1)OCc1ccccc1",
+    "title": "Benzyl Cinnamate",
+    "inchikey": "NGHOLYJTSCBCGC-VAWYXSNFSA-N"
+  },
+  "81-14-1": {
+    "cas": "81-14-1",
+    "smiles": "CC1=C(C(=C(C(=C1[N+](=O)[O-])C(C)(C)C)[N+](=O)[O-])C)C(=O)C",
+    "canonical_smiles": "CC(=O)c1c(C)c([N+](=O)[O-])c(C(C)(C)C)c([N+](=O)[O-])c1C",
+    "title": "Musk ketone",
+    "inchikey": "WXCMHFPAUCOJIG-UHFFFAOYSA-N"
+  },
+  "101-85-9": {
+    "cas": "101-85-9",
+    "smiles": "CCCCC/C(=C/C1=CC=CC=C1)/CO",
+    "canonical_smiles": "CCCCC/C(=C/c1ccccc1)CO",
+    "title": "2-Pentyl-3-phenylprop-2-en-1-ol",
+    "inchikey": "LIPHCKNQPJXUQF-KAMYIIQDSA-N"
+  },
+  "127-51-5": {
+    "cas": "127-51-5",
+    "smiles": "CC1=CCCC(C1/C=C(\\C)/C(=O)C)(C)C",
+    "canonical_smiles": "CC(=O)/C(C)=C/C1C(C)=CCCC1(C)C",
+    "title": "3-Methyl-4-(2,6,6-trimethyl-2-cyclohexen-1-yl)-3-buten-2-one",
+    "inchikey": "JRJBVWJSTHECJK-PKNBQFBNSA-N"
+  },
+  "32388-55-9": {
+    "cas": "32388-55-9",
+    "smiles": "C[C@@H]1CC[C@@H]2[C@@]13C[C@H](C2(C)C)C(=C(C3)C(=O)C)C",
+    "canonical_smiles": "CC(=O)C1=C(C)[C@@H]2C[C@@]3(C1)[C@H](C)CC[C@H]3C2(C)C",
+    "title": "Acetylcedrene",
+    "inchikey": "YBUIAJZFOGJGLJ-SWRJLBSHSA-N"
+  },
+  "104-21-2": {
+    "cas": "104-21-2",
+    "smiles": "CC(=O)OCC1=CC=C(C=C1)OC",
+    "canonical_smiles": "COc1ccc(COC(C)=O)cc1",
+    "title": "4-Methoxybenzyl acetate",
+    "inchikey": "HFNGYHHRRMSKEU-UHFFFAOYSA-N"
+  },
+  "15706-73-7": {
+    "cas": "15706-73-7",
+    "smiles": "CCCCOC(=O)C(C)CC",
+    "canonical_smiles": "CCCCOC(=O)C(C)CC",
+    "title": "Butyl 2-methyl butyrate",
+    "inchikey": "OTKQNSSMCDLVQV-UHFFFAOYSA-N"
+  },
+  "7775-00-0": {
+    "cas": "7775-00-0",
+    "smiles": "CC(C)C1=CC=C(C=C1)CCC=O",
+    "canonical_smiles": "CC(C)c1ccc(CCC=O)cc1",
+    "title": "Cuminyl acetaldehyde",
+    "inchikey": "RLEFOSDUWZYGOS-UHFFFAOYSA-N"
+  },
+  "53767-93-4": {
+    "cas": "53767-93-4",
+    "smiles": "CC(CCCC(C)(C)OC(=O)C)C=C",
+    "canonical_smiles": "C=CC(C)CCCC(C)(C)OC(C)=O",
+    "title": "2,6-Dimethyl-7-octen-2-yl acetate",
+    "inchikey": "BEARMGATPGLSKG-UHFFFAOYSA-N"
+  },
+  "103-36-6": {
+    "cas": "103-36-6",
+    "smiles": "CCOC(=O)/C=C/C1=CC=CC=C1",
+    "canonical_smiles": "CCOC(=O)/C=C/c1ccccc1",
+    "title": "Ethyl Cinnamate",
+    "inchikey": "KBEBGUQPQBELIU-CMDGGOBGSA-N"
+  },
+  "105-87-3": {
+    "cas": "105-87-3",
+    "smiles": "CC(=CCC/C(=C/COC(=O)C)/C)C",
+    "canonical_smiles": "CC(=O)OC/C=C(\\C)CCC=C(C)C",
+    "title": "Geranyl Acetate",
+    "inchikey": "HIGQPQRQIQDZMP-DHZHZOJOSA-N"
+  },
+  "141-12-8": {
+    "cas": "141-12-8",
+    "smiles": "CC(=CCC/C(=C\\COC(=O)C)/C)C",
+    "canonical_smiles": "CC(=O)OC/C=C(/C)CCC=C(C)C",
+    "title": "Neryl acetate",
+    "inchikey": "HIGQPQRQIQDZMP-FLIBITNWSA-N"
+  },
+  "7212-44-4": {
+    "cas": "7212-44-4",
+    "smiles": "CC(=CCC/C(=C/CCC(C)(C=C)O)/C)C",
+    "canonical_smiles": "C=CC(C)(O)CC/C=C(\\C)CCC=C(C)C",
+    "title": "Nerolidol",
+    "inchikey": "FQTLCLSUCSAZDY-SDNWHVSQSA-N"
+  },
+  "78-70-6": {
+    "cas": "78-70-6",
+    "smiles": "CC(=CCCC(C)(C=C)O)C",
+    "canonical_smiles": "C=CC(C)(O)CCC=C(C)C",
+    "title": "Linalool",
+    "inchikey": "CDOSHBSSFJOMGT-UHFFFAOYSA-N"
+  },
+  "5989-27-5": {
+    "cas": "5989-27-5",
+    "smiles": "CC1=CC[C@@H](CC1)C(=C)C",
+    "canonical_smiles": "C=C(C)[C@H]1CC=C(C)CC1",
+    "title": "(+)-Limonene",
+    "inchikey": "XMGQYMWWDOXHJM-JTQLQIEISA-N"
+  }
+}
